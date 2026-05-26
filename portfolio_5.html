@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Luis Farias</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: #0b0b0b;
+    color: #d4d4d4;
+    font-family: 'DM Sans', sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 80px 32px 120px;
+    line-height: 1.7;
+  }
+
+  header { margin-bottom: 72px; }
+  .name { font-size: 42px; font-weight: 700; color: #f0f0f0; letter-spacing: -1px; }
+  .role { font-family: 'DM Mono', monospace; font-size: 13px; color: #2f7fff; margin-top: 8px; letter-spacing: 1px; }
+
+  .about {
+    margin-top: 28px;
+    padding-top: 28px;
+    border-top: 1px solid #1a1a1a;
+  }
+  .about p {
+    font-size: 15px;
+    color: #555;
+    max-width: 560px;
+    margin-bottom: 14px;
+  }
+  .about p strong { color: #aaa; font-weight: 600; }
+
+  .currently {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .currently-item {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: #444;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .currently-item span.arrow { color: #2f7fff; flex-shrink: 0; }
+  .currently-item span.txt strong { color: #777; font-weight: 500; }
+
+  .nav { margin-top: 40px; display: flex; gap: 24px; }
+  .nav a { font-family: 'DM Mono', monospace; font-size: 12px; color: #333; text-decoration: none; letter-spacing: 1px; transition: color 0.2s; }
+  .nav a:hover { color: #2f7fff; }
+
+  section { margin-bottom: 72px; }
+  .label { font-family: 'DM Mono', monospace; font-size: 11px; color: #333; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 28px; }
+
+  .coming-soon {
+    padding: 48px 0;
+    border-top: 1px solid #1a1a1a;
+    border-bottom: 1px solid #1a1a1a;
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    color: #2a2a2a;
+    letter-spacing: 1px;
+  }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .skill { font-family: 'DM Mono', monospace; font-size: 12px; color: #555; border: 1px solid #1e1e1e; padding: 8px 16px; transition: color 0.2s, border-color 0.2s; }
+  .skill:hover { color: #d4d4d4; border-color: #333; }
+
+  .contact-line { font-family: 'DM Mono', monospace; font-size: 13px; color: #444; margin-bottom: 12px; display: flex; gap: 12px; align-items: center; }
+  .contact-line a { color: #d4d4d4; text-decoration: none; transition: color 0.2s; }
+  .contact-line a:hover { color: #2f7fff; }
+  .dot { color: #1e1e1e; }
+
+  footer { margin-top: 80px; font-family: 'DM Mono', monospace; font-size: 11px; color: #222; letter-spacing: 1px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="name">Luis Farias</div>
+  <div class="role">// Cybersecurity Student</div>
+
+  <div class="about">
+    <p>
+      I'm a cybersecurity student really into <strong>offensive security</strong> — basically understanding how systems get attacked so I know how to defend them.
+      I like keeping it hands-on, whether that's grinding CTF challenges, practicing on lab environments, or just going down a rabbit hole studying how real exploits work.
+    </p>
+    <p>
+      Most of my focus right now is on <strong>penetration testing</strong> — recon, exploitation, post-exploitation, the whole flow.
+
+    </p>
+
+    <div class="currently">
+      <div class="currently-item">
+        <span class="arrow">→</span>
+        <span class="txt"><strong>Working toward</strong> the HTB CPTS (Certified Penetration Testing Specialist)</span>
+      </div>
+      <div class="currently-item">
+        <span class="arrow">→</span>
+
+      </div>
+      <div class="currently-item">
+        <span class="arrow">→</span>
+        <span class="txt"><strong>Learning</strong> web app attacks, Active Directory, and privilege escalation</span>
+      </div>
+      <div class="currently-item">
+        <span class="arrow">→</span>
+        <span class="txt"><strong>Open to</strong> internships, junior roles, and CTF teams</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="projects">
+  <div class="label">Projects</div>
+  <div class="coming-soon">// Coming soon — currently building.</div>
+</section>
+
+<section id="skills">
+  <div class="label">Skills & Tools</div>
+  <div class="skills">
+    <div class="skill">Penetration Testing</div>
+    <div class="skill">Linux</div>
+    <div class="skill">Python</div>
+    <div class="skill">Bash</div>
+    <div class="skill">Networking</div>
+    <div class="skill">Active Directory</div>
+    <div class="skill">Web App Security</div>
+    <div class="skill">Reverse Engineering</div>
+    <div class="skill">Burp Suite</div>
+    <div class="skill">Nmap</div>
+    <div class="skill">Metasploit</div>
+    <div class="skill">Wireshark</div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <div class="label">Contact</div>
+
+
+  <div class="contact-line"><span class="dot">—</span><a href="https://www.linkedin.com/in/luisfariasf" target="_blank">linkedin.com/in/luisfariasf</a></div>
+
+
+</section>
+
+<footer>© 2026 Luis Farias</footer>
+
+</body>
+</html>
